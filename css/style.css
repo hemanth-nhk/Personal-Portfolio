@@ -135,23 +135,30 @@ code {
 .navbar-brand {
   color: var(--ink);
   font-weight: 700;
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .navbar-brand:hover {
-  color: var(--ink);
+  color: var(--accent);
 }
 
 .nav-link {
   color: var(--ink);
   font-family: var(--head);
-  font-weight: 500;
-  transition: color 0.2s;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius);
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.nav-link:hover,
+.nav-link:hover {
+  color: var(--accent);
+  background-color: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
 .nav-link.active {
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .menu-btn {
@@ -176,13 +183,12 @@ code {
   font-weight: 600;
   cursor: pointer;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   user-select: none;
 }
 
 .theme-btn:hover {
   border-color: var(--accent);
-  transform: translateY(-1px);
   box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 25%, transparent);
 }
 
@@ -884,6 +890,12 @@ code {
 .nav-resume {
   font-weight: 700 !important;
   color: var(--accent) !important;
+  border-radius: var(--radius);
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.nav-resume:hover {
+  color: var(--accent) !important;
+  background-color: color-mix(in srgb, var(--accent) 14%, transparent);
 }
 
 /* Contact Card */
