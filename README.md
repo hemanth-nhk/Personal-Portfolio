@@ -21,7 +21,7 @@ Open `index.html` directly in any web browser. No build steps or server setup ne
    - [Personal-Portfolio](https://github.com/hemanth-nhk/Personal-Portfolio)
 3. **Contact Details**:
    - Email: `nallurihemanth1205@gmail.com`
-   - LinkedIn: [linkedin.com/in/hemanth-nalluri-3804803a2](https://linkedin.com/in/hemanth-nalluri-3804803a2)
+   - LinkedIn: [linkedin.com/in/hemanth-kumar-nalluri-3804803a2](https://www.linkedin.com/in/hemanth-kumar-nalluri-3804803a2)
    - GitHub: [github.com/hemanth-nhk](https://github.com/hemanth-nhk)
 
 ## Directory Structure
